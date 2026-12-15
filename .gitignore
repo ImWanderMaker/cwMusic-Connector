@@ -1,0 +1,34 @@
+# Go 빌드 산출물
+/connect
+/cwmusic-connect
+/cwmusic-connect-*
+*.exe
+dist/
+*.test
+*.out
+coverage.out
+
+# 런타임 데이터 / 설정 / 백업 (절대 커밋하지 않는다)
+data/
+config/
+backup/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# 환경변수와 비밀값
+.env
+.env.*
+!config.example.env
+
+# TLS 인증서/키
+*.crt
+*.key
+*.pem
+
+# 편집기 / OS
+.idea/
+.vscode/
+.DS_Store
