@@ -57,7 +57,7 @@ jobs:
           go mod tidy
           go build -trimpath -ldflags="-s -w" \
             -o "dist/cwmusic-connect-${{ matrix.goos }}-${{ matrix.goarch }}${{ matrix.ext }}" \
-            ./cmd/connect
+            ./cmd/cwMusic-Connect
       - name: 아티팩트 업로드
         uses: actions/upload-artifact@v4
         with:
